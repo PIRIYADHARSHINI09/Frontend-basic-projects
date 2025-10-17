@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #bbb;
+    color: blueviolet;
+}
+
+.login-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 0px grey;
+}
+
+.header header {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: aquamarine;
+}
+
+.input-box {
+    margin: 10px 0;
+    width: 100%;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.input-field::placeholder {
+    color: grey;
+}
+
+.forget {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.forget a {
+    text-decoration: none;
+    color: black;
+}
+
+.forget a:hover {
+    text-decoration: underline;
+}
+
+.input-submit button {
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.input-submit button:hover {
+    background: blueviolet;
+}
+
+.sign-up {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.sign-up a {
+    text-decoration: underline;
+    color: blue;
+}
